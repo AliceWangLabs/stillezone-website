@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get help with Stillezone, the personal wellbeing and self-reflection app for music students and professional musicians.">
+  <title>Support — Stillezone</title>
+  <style>
+    :root {
+      --bg: #f3f8f6;
+      --surface: #ffffff;
+      --ink: #193b3a;
+      --muted: #617875;
+      --accent: #2d7771;
+      --accent-soft: #e2f0ec;
+      --line: #dce9e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    .page {
+      width: min(100% - 36px, 780px);
+      margin: 0 auto;
+      padding: 64px 0 48px;
+    }
+    header { margin-bottom: 34px; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .mark {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      font-size: 17px;
+    }
+    h1 {
+      margin: 22px 0 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 7vw, 3.8rem);
+      font-weight: 500;
+      letter-spacing: -0.045em;
+      line-height: 1.08;
+    }
+    .intro {
+      max-width: 610px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+    .panel {
+      margin: 22px 0;
+      padding: 26px 28px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--surface);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      font-weight: 500;
+    }
+    h3 {
+      margin: 20px 0 5px;
+      font-size: 1rem;
+      font-weight: 650;
+    }
+    p { margin: 8px 0 12px; }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .contact {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 17px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .contact:hover { filter: brightness(0.94); }
+    ul { padding-left: 21px; }
+    li { margin: 6px 0; }
+    footer {
+      padding-top: 22px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+    @media (max-width: 520px) {
+      .page { padding-top: 42px; }
+      .panel { padding: 22px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="brand"><span class="mark" aria-hidden="true">♫</span> Stillezone</div>
+      <h1>How can we help?</h1>
+      <p class="intro">Questions, feedback, or something not working as expected? We're here to help you get the most out of Stillezone.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact support</h2>
+      <p>If you need help with the app, have encountered a bug, or would like to share a suggestion, please get in touch by email.</p>
+      <p><strong>Email:</strong> <a href="mailto:[YOUR SUPPORT EMAIL]">[YOUR SUPPORT EMAIL]</a></p>
+      <a class="contact" href="mailto:[YOUR SUPPORT EMAIL]?subject=Stillezone%20Support">Email Stillezone Support</a>
+      <p class="muted">When reporting a technical issue, it helps to include your device model, iOS version, app version, and a short description of what happened. Please avoid sending sensitive personal information.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently asked questions</h2>
+
+      <h3>What is Stillezone?</h3>
+      <p>Stillezone is a personal wellbeing and self-reflection app designed for music students and professional musicians. It offers tools to check in with your emotions, organise musical projects, and explore personal patterns over time.</p>
+
+      <h3>How do I record a mood?</h3>
+      <p>Open the Mood Tracking section and follow the available check-in options to record how you are feeling. You can return to your entries and explore your wellbeing information over time.</p>
+
+      <h3>What are Projects for?</h3>
+      <p>Projects help you organise the musical work and commitments that matter to you. You can use them to give context to relevant mood entries where that option is available.</p>
+
+      <h3>What does the Statistics section show?</h3>
+      <p>Statistics presents visual summaries of the mood information recorded in the app. The information reflects the entries you choose to add.</p>
+
+      <h3>Are the articles in Discover finished educational resources?</h3>
+      <p>During the current beta, Discover may contain sample articles used for demonstration and testing. These are placeholder examples, not finished or professionally validated educational resources.</p>
+
+      <h3>Is Stillezone a therapy or medical app?</h3>
+      <p>No. Stillezone is intended for personal wellbeing awareness and self-reflection. It does not provide medical diagnosis, professional mental health treatment, or therapy.</p>
+
+      <h3>How can I share feedback?</h3>
+      <p>Contact us by email and describe what you liked, what was confusing, or what you think could be improved. Screenshots can also help explain a technical issue, but make sure they do not reveal private information.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Privacy</h2>
+      <p>For information about how Stillezone handles information and data, please read our <a href="../privacy/">Privacy Policy</a>.</p>
+      <p class="muted">If the Privacy Policy link does not work on your website, update it to the full published URL of your privacy page.</p>
+    </section>
+
+    <footer>
+      <p>Stillezone · Support</p>
+      <p>Thank you for helping us make Stillezone better.</p>
+    </footer>
+  </main>
+</body>
+</html>
