@@ -5,119 +5,157 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Support for Stillezone, a personal wellbeing and self-reflection app for musicians.">
 <title>Support — Stillezone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f8f6;--ink:#173f3d;--muted:#647875;--line:#e2ebe7}
+:root{--bg:#f5f8f6;--ink:#173f3d;--text:#405b57;--muted:#647875;--line:#e2ebe7;--brand:#075b57;--tint:#d9efeb;--serif:Lora,Georgia,serif;--sans:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7}
-header{padding:60px 24px 44px;text-align:center;background:#d9efeb}
-.brand{color:#075b57;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-h1{margin:12px 0 0;font:500 clamp(36px,7vw,54px) Georgia,serif;letter-spacing:-.035em}
-.updated{color:var(--muted);font-size:14px}
-main{width:min(760px,calc(100% - 36px));margin:32px auto 60px;padding:clamp(24px,5vw,48px);background:white;border:1px solid var(--line);border-radius:18px}
-.intro{font-size:17px}
-h2{margin:32px 0 8px;font:500 23px Georgia,serif}
-p,li{color:#405b57}
-.notice{margin:24px 0;padding:16px 18px;background:#fff8e8;border-left:3px solid #d5ad55;border-radius:8px;color:#735a27;font-size:14px}
-footer{text-align:center;padding:24px;color:var(--muted);font-size:13px}
-@media(max-width:520px){header{padding:44px 18px 32px}main{margin-top:18px;border-radius:14px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.75 var(--sans);-webkit-text-size-adjust:100%}
+header{padding:76px 24px 60px;text-align:center;background:var(--tint)}
+.brand{color:var(--brand);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+h1{margin:14px 0 0;font:500 clamp(38px,7vw,54px)/1.15 var(--serif);letter-spacing:-.02em}
+.lead{max-width:460px;margin:14px auto 0;color:var(--text)}
+.updated{margin:6px 0 0;color:var(--muted);font-size:14px}
+main{width:min(760px,calc(100% - 36px));margin:40px auto 56px;padding:clamp(28px,6vw,60px);background:#fff;border:1px solid var(--line);border-radius:18px}
+section+section{margin-top:68px}
+h2{margin:0 0 16px;font:500 24px/1.3 var(--serif)}
+p,li{color:var(--text)}
+p{margin:0 0 16px}
+a{color:var(--brand)}
+.button{display:inline-block;margin:4px 0 24px;padding:8px 18px;background:var(--tint);border:1px solid #bfe0da;color:var(--brand);border-radius:999px;font-size:15px;font-weight:600;line-height:1.5;text-decoration:none}
+.button:hover{background:#cbe7e2}
+.button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6fb8b1;outline-offset:3px;border-radius:6px}
+.notice{margin:32px 0 0;padding:18px 22px;background:#fff8e8;border-left:3px solid #d5ad55;border-radius:8px;color:#735a27;font-size:16px}
+.faq{margin:20px 0 0}
+details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px;padding:16px 2px;cursor:pointer;color:var(--ink);font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border-right:2px solid var(--brand);border-bottom:2px solid var(--brand);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg)}
+.answer{padding:2px 2px 26px}
+.answer p{margin:0 0 14px}
+.answer p:last-child,.answer ul:last-child{margin-bottom:0}
+.answer ul{margin:0 0 14px;padding-left:22px}
+.answer li{margin-bottom:8px}
+.muted{color:var(--muted);font-size:16px}
+section>.muted:last-child{margin:24px 0 0}
+footer{padding:0 24px 72px;text-align:center;color:var(--muted);font-size:15px}
+footer p{margin:4px 0}
+@media (max-width:520px){header{padding:56px 18px 44px}main{margin-top:20px;border-radius:14px}section+section{margin-top:56px}}
+@media (prefers-reduced-motion:reduce){summary::after{transition:none}}
 </style>
 </head>
 <body>
-<header><div class="brand">Stillezone</div><h1>Support</h1><p class="updated">Last updated: December 8, 2026</p></header>
+<header>
+  <div class="brand">Stillezone</div>
+  <h1>Support</h1>
+  <p class="lead">Answers to common questions, and how to reach us.</p>
+  <p class="updated">Last updated: December 10, 2026</p>
+</header>
+
 <main>
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact us</h2>
+    <p>We're happy to help with questions, bugs, or suggestions. Email us at <a href="mailto:yuxuan.wang.mus@outlook.com">yuxuan.wang.mus@outlook.com</a>.</p>
+    <a class="button" href="mailto:yuxuan.wang.mus@outlook.com?subject=Stillezone%20Support">Email Stillezone Support</a>
+    <p class="muted">When reporting a problem, it helps to include your device model, iOS version, app version (shown in TestFlight or the App Store), and a short description of what happened. Screenshots are useful, but please make sure they don't show private information, and avoid sending sensitive personal details. We also welcome feedback on what you liked, what was confusing, or what could be better.</p>
+    <p class="notice"><strong>Stillezone is not an emergency or crisis service.</strong> If you are in distress or in danger, please contact your local emergency services or a qualified professional.</p>
+  </section>
 
-    <section class="panel" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact support</h2>
-      <p>If you need help with the app, have encountered a bug, or would like to share a suggestion, please get in touch by email.</p>
-      <p><strong>Email:</strong> <a href="mailto:[YOUR SUPPORT EMAIL]">[yuxuan.wang.mus@outlook.com]</a></p>
-      <a class="contact" href="mailto:[yuxuan.wang.mus@outlook.com]?subject=Stillezone%20Support">Email Stillezone Support</a>
-      <p class="muted">When reporting a technical issue, it helps to include your device model, iOS version, app version, and a short description of what happened. Please avoid sending sensitive personal information.</p>
-    </section>
+  <section aria-labelledby="started">
+    <h2 id="started">Getting started</h2>
+    <div class="faq">
+      <details>
+        <summary>What is Stillezone?</summary>
+        <div class="answer"><p>Stillezone is a personal wellbeing and self-reflection app for music students and professional musicians. You can check in with your emotions, organise your musical projects, time your practice, and explore patterns over time.</p></div>
+      </details>
+      <details>
+        <summary>How do I record a mood?</summary>
+        <div class="answer"><p>Tap <strong>+ Mood</strong> on the Home screen. Choose how you're feeling (or add your own words with <strong>+ Other</strong>), rate the intensity, energy, stress and motivation, say what it relates to, and link it to one or more projects. The last step asks what worked well, what could be improved, and how you're feeling. You can save after choosing just one feeling, and everything else is optional.</p></div>
+      </details>
+      <details>
+        <summary>How do I edit or delete a check-in?</summary>
+        <div class="answer"><p>Open <strong>See all</strong> under Recent moods on Home, then use <strong>Edit</strong> or <strong>Delete</strong> on any check-in.</p></div>
+      </details>
+      <details>
+        <summary>What are Projects for?</summary>
+        <div class="answer"><p>Projects let you give context to your check-ins and practice, such as a recital, an audition, or a piece you're learning. A project can contain sub-projects. Projects in the category Concert that have a date appear in the concert countdown and calendar (calendar icon on the Projects screen).</p></div>
+      </details>
+      <details>
+        <summary>How does the Focus timer work?</summary>
+        <div class="answer"><p>Choose a task, pick a focus and rest bundle (for example 25 + 5 minutes), and repeat it up to three times. Your focus time is saved to the Focus log and to Stats.</p></div>
+      </details>
+      <details>
+        <summary>What does Stats show?</summary>
+        <div class="answer"><p>Stats shows your recorded moods and practice time for Today, Week, Month, Season, or Year. It reflects only what you choose to record.</p></div>
+      </details>
+    </div>
+  </section>
 
-    <section class="panel" aria-labelledby="faq-heading">
-      <h2 id="faq-heading">Frequently asked questions</h2>
+  <section aria-labelledby="data">
+    <h2 id="data">Your data</h2>
+    <div class="faq">
+      <details>
+        <summary>Where is my data stored?</summary>
+        <div class="answer"><p>Only on your device. There is no account and no cloud sync, and we don't receive your entries. If you delete the app or change phones without exporting first, your data will be lost.</p></div>
+      </details>
+      <details>
+        <summary>How do I back up my data?</summary>
+        <div class="answer"><p>Go to <strong>Settings → Data → Export JSON</strong>. On iPhone, the share sheet opens so you can save the file to Files, AirDrop it, or store it elsewhere. The file contains personal information such as moods and projects, so please keep it secure.</p></div>
+      </details>
+      <details>
+        <summary>How do I restore my data or move to a new phone?</summary>
+        <div class="answer">
+          <p>Go to <strong>Settings → Data → Import JSON</strong> and choose your file. You can:</p>
+          <ul>
+            <li><strong>Merge</strong> to add only the records you don't already have.</li>
+            <li><strong>Replace everything</strong> to swap your current data for the file's contents.</li>
+          </ul>
+          <p>If you have data you want to keep, export it first. Only import files from sources you trust.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I delete my data?</summary>
+        <div class="answer"><p>Go to <strong>Settings → Data</strong>. <strong>Manage records</strong> removes individual check-ins, and <strong>Clear all data</strong> removes everything and can't be undone. Deleting the app also removes its data.</p></div>
+      </details>
+    </div>
+    <p class="muted">For more detail, read our <a href="https://alicewanglabs.github.io/stillezone-website/privacy">Privacy Policy</a>.</p>
+  </section>
 
-      <h3>What is Stillezone?</h3>
-      <p>Stillezone is a personal wellbeing and self-reflection app designed for music students and professional musicians. It offers tools to check in with your emotions, organise musical projects, and explore personal patterns over time.</p>
+  <section aria-labelledby="know">
+    <h2 id="know">Good to know</h2>
+    <div class="faq">
+      <details>
+        <summary>Is Stillezone a therapy or medical app?</summary>
+        <div class="answer"><p>No. Stillezone supports self-reflection and wellbeing awareness. It does not provide diagnosis, treatment, or therapy.</p></div>
+      </details>
+      <details>
+        <summary>Are the articles in Discover finished?</summary>
+        <div class="answer"><p>Not yet. At the moment, the articles are placeholder examples for testing, not finished or professionally validated resources. Real articles are being planned.</p></div>
+      </details>
+      <details>
+        <summary>Known limitations</summary>
+        <div class="answer">
+          <p>We're improving these gradually:</p>
+          <ul>
+            <li>In the mood check-in, you can't swipe left or right to change steps. Use the Back and Next buttons.</li>
+            <li>Projects can't be deleted yet. You can archive them.</li>
+            <li>In an individual project, swiping right doesn't take you back to Projects or the main screen. Use the Back button.</li>
+            <li>Check-in reminders are simulated and don't send notifications yet.</li>
+            <li>The app is available in English only.</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
 
-      <h3>How do I record a mood?</h3>
-      <p>Open the Mood Tracking section and follow the available check-in options to record how you are feeling. You can return to your entries and explore your wellbeing information over time.</p>
-
-      <h3>What are Projects for?</h3>
-      <p>Projects help you organise the musical work and commitments that matter to you. You can use them to give context to relevant mood entries where that option is available.</p>
-
-      <h3>What does the Statistics section show?</h3>
-      <p>Statistics presents visual summaries of the mood information recorded in the app. The information reflects the entries you choose to add.</p>
-
-      <h3>Are the articles in Discover finished educational resources?</h3>
-      <p>During the current beta, Discover may contain sample articles used for demonstration and testing. These are placeholder examples, not finished or professionally validated educational resources.</p>
-
-      <h3>Is Stillezone a therapy or medical app?</h3>
-      <p>No. Stillezone is intended for personal wellbeing awareness and self-reflection. It does not provide medical diagnosis, professional mental health treatment, or therapy.</p>
-<section>
-  <h2>Saving and Importing Your Data</h2>
-
-  <p>
-    Stillezone provides options to export and import your app data,
-    allowing you to keep a personal backup and transfer your records
-    when needed.
-  </p>
-
-  <h3>Exporting your data</h3>
-
-  <p>
-    You can use the <strong>Export JSON</strong> button in the app's
-    data section to export your available records as a JSON file.
-    Save this file in a secure location of your choice, such as your
-    personal computer or a secure file storage location.
-  </p>
-
-  <p>
-    Your exported file may contain personal information, including
-    mood entries and musical project information. Please keep it
-    secure and avoid sharing it with others.
-  </p>
-
-  <h3>Importing your data</h3>
-
-  <p>
-    To restore previously exported data, select <strong>Import JSON</strong>
-    and choose a Stillezone JSON file from your device. Follow the
-    instructions displayed in the app to complete the import.
-  </p>
-
-  <p>
-    Only import files from sources you trust. Keep a separate backup
-    of your existing data before importing another file.
-  </p>
-
-  <h3>Managing and deleting records</h3>
-
-  <p>
-    Stillezone also provides options to manage individual records,
-    reset demonstration data, or clear all app data. Please review
-    any confirmation messages carefully before proceeding, as
-    deleting data may be permanent.
-  </p>
-
-  <p>
-    Exported JSON files are saved outside the app's local storage.
-    Stillezone does not receive or store these exported files.
-  </p>
-</section>
-      
-      <h3>How can I share feedback?</h3>
-      <p>Contact us by email and describe what you liked, what was confusing, or what you think could be improved. Screenshots can also help explain a technical issue, but make sure they do not reveal private information.</p>
-    </section>
-
-    <section class="panel" aria-labelledby="privacy-heading">
-      <h2 id="privacy-heading">Privacy</h2>
-      <p>For information about how Stillezone handles information and data, please read our <a href="../privacy/">Privacy Policy</a>.</p>
-
-    <footer>
-      <p>Stillezone · Support</p>
-      <p>Thank you for helping us make Stillezone better.</p>
-    </footer>
-  </main>
+<footer>
+  <p>Stillezone · Support</p>
+  <p>Thank you for helping us make Stillezone better.</p>
+</footer>
 </body>
 </html>
+
